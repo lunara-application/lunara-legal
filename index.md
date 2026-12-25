@@ -1,5 +1,5 @@
 Lunara Privacy Policy
-Last updated: October 27, 2026
+Last updated: December 24, 2026
 
 Lunara ("we", "us", "the app") is an astrology and tarot app for iPhone and Android. This policy explains what we collect, why, how it is stored, and who we share it with. We keep data collection to what the app needs to work.
 
@@ -22,6 +22,8 @@ Reports. If you report a reading or a reply from Luna, we store the reported tex
 Friends. If you use friends features, we store your friend code, the friend requests you send and receive, and your accepted friendships. Accepted friends can see your name, sun sign, friend code, and your reading for the day. They cannot see your birth details, your journal, or your conversations with Luna, and they cannot change your account.
 
 Subscription status. If you subscribe to Lunara Premium, the App Store or Google Play processes the payment, and our subscription provider RevenueCat tells us whether your subscription is active. We never receive or store your payment card details.
+
+How you found us. If you came from a link in one of our videos or posts, we save which link it was (for example, the name of the video) with your account. We use it to count which videos people find useful. It is deleted with your account.
 
 Usage limits. We count how many readings and Luna questions you use each day or week, to apply the free limits and prevent abuse.
 
