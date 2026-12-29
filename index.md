@@ -1,5 +1,5 @@
 Lunara Privacy Policy
-Last updated: December 28, 2026
+Last updated: December 29, 2026
 
 Lunara ("we", "us", "the app") is an astrology and tarot app for iPhone and Android. This policy explains what we collect, why, how it is stored, and who we share it with. We keep data collection to what the app needs to work.
 
@@ -23,6 +23,8 @@ Friends. If you use friends features, we store your friend code, the friend requ
 
 Subscription status. If you subscribe to Lunara Premium, Google Play or the App Store processes the payment, and our subscription provider RevenueCat tells us whether your subscription is active. If you subscribe in the browser version, Stripe sells the subscription and processes the payment through its Link service, and we send it your email address and account ID to start the checkout. We never receive or store your payment card details.
 
+The couple report on our website. The birthdays, birth times, cities, and name you type for the couple report are not sent to us or to Stripe. If you buy the report, your browser saves them on your device so it can open the report again, and the link to your report contains them. Stripe sells the report and processes the payment through its Link service. It receives your payment details and a random-looking code that we use to match the payment to your report. When you open the report, we ask Stripe whether it was paid. If you look up a purchase, you send us the email you paid with and a number from your receipt; we use them to ask Stripe, and we store only a scrambled form of the email with a daily count of tries. If you change the details of a report, we store the new code.
+
 How you found us. If you came from a link in one of our videos or posts, we save which link it was (for example, the name of the video) with your account. We use it to count which videos people find useful. It is deleted with your account.
 
 Usage limits. We count how many readings and Luna questions you use each day or week, to apply the free limits and prevent abuse.
@@ -45,7 +47,7 @@ Anthropic (Claude AI): writes your readings and Luna's replies. The details a re
 Google Places: finds your birth city as you type it. See https://policies.google.com/privacy.
 RevenueCat (subscription management): keeps track of whether your subscription is active. See https://www.revenuecat.com/privacy.
 Apple App Store and Google Play: process payments for Lunara Premium. See https://www.apple.com/legal/privacy and https://policies.google.com/privacy.
-Stripe (through Link): sells Lunara Premium in the browser version, processes the payment, and sends the receipts. See https://stripe.com/privacy and https://link.com/privacy.
+Stripe (browser version and website, through Link): sells Lunara Premium and the couple report, processes the payment, and sends the receipts. See https://stripe.com/privacy and https://link.com/privacy.
 
 Data retention and deletion
 Your data is stored for as long as your account exists. You can delete your account at any time in the app under Settings, then Delete account, or by following the steps at https://lunara-application.github.io/lunara-legal/delete-account.html. Deleting your account permanently removes your sign-in, your profile, your readings, your Luna conversations, your journal, your friend code, friendships and friend requests, and your subscription record at RevenueCat. Reports you sent about AI content may be kept for review. Deleting your account does not cancel a subscription; cancel it in Google Play, in the App Store, or, if you subscribed in the browser, at https://app.link.com. Removing the app from your phone does not by itself delete your account.
