@@ -1,5 +1,5 @@
 Lunara Privacy Policy
-Last updated: December 24, 2026
+Last updated: December 28, 2026
 
 Lunara ("we", "us", "the app") is an astrology and tarot app for iPhone and Android. This policy explains what we collect, why, how it is stored, and who we share it with. We keep data collection to what the app needs to work.
 
@@ -21,7 +21,7 @@ Reports. If you report a reading or a reply from Luna, we store the reported tex
 
 Friends. If you use friends features, we store your friend code, the friend requests you send and receive, and your accepted friendships. Accepted friends can see your name, sun sign, friend code, and your reading for the day. They cannot see your birth details, your journal, or your conversations with Luna, and they cannot change your account.
 
-Subscription status. If you subscribe to Lunara Premium, the App Store or Google Play processes the payment, and our subscription provider RevenueCat tells us whether your subscription is active. We never receive or store your payment card details.
+Subscription status. If you subscribe to Lunara Premium, Google Play or the App Store processes the payment, and our subscription provider RevenueCat tells us whether your subscription is active. If you subscribe in the browser version, Stripe sells the subscription and processes the payment through its Link service, and we send it your email address and account ID to start the checkout. We never receive or store your payment card details.
 
 How you found us. If you came from a link in one of our videos or posts, we save which link it was (for example, the name of the video) with your account. We use it to count which videos people find useful. It is deleted with your account.
 
@@ -45,9 +45,10 @@ Anthropic (Claude AI): writes your readings and Luna's replies. The details a re
 Google Places: finds your birth city as you type it. See https://policies.google.com/privacy.
 RevenueCat (subscription management): keeps track of whether your subscription is active. See https://www.revenuecat.com/privacy.
 Apple App Store and Google Play: process payments for Lunara Premium. See https://www.apple.com/legal/privacy and https://policies.google.com/privacy.
+Stripe (through Link): sells Lunara Premium in the browser version, processes the payment, and sends the receipts. See https://stripe.com/privacy and https://link.com/privacy.
 
 Data retention and deletion
-Your data is stored for as long as your account exists. You can delete your account at any time in the app under Settings, then Delete account, or by following the steps at https://lunara-application.github.io/lunara-legal/delete-account.html. Deleting your account permanently removes your sign-in, your profile, your readings, your Luna conversations, your journal, your friend code, friendships and friend requests, and your subscription record at RevenueCat. Reports you sent about AI content may be kept for review. Deleting your account does not cancel a subscription; cancel it in the App Store or Google Play. Removing the app from your phone does not by itself delete your account.
+Your data is stored for as long as your account exists. You can delete your account at any time in the app under Settings, then Delete account, or by following the steps at https://lunara-application.github.io/lunara-legal/delete-account.html. Deleting your account permanently removes your sign-in, your profile, your readings, your Luna conversations, your journal, your friend code, friendships and friend requests, and your subscription record at RevenueCat. Reports you sent about AI content may be kept for review. Deleting your account does not cancel a subscription; cancel it in Google Play, in the App Store, or, if you subscribed in the browser, at https://app.link.com. Removing the app from your phone does not by itself delete your account.
 
 Children
 Lunara is intended for adults. It is not directed to children under 13 (or the minimum age in your region), and we do not knowingly collect data from children. If you believe a child has provided us data, contact us and we will delete it.
