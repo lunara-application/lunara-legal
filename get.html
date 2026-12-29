@@ -6,11 +6,12 @@
   <title>Get Lunara</title>
   <meta name="description" content="Get Lunara for iPhone or Android.">
   <script>
-    // Send phones straight to their own store. Runs before the page paints, so
+    // Send Android to Google Play and iPhones to the website. Runs before the page paints, so
     // most visitors never see this page at all. replace() rather than a normal
     // navigation, so the back button does not land here and bounce them again.
     (function () {
-      var APP_STORE = 'https://apps.apple.com/app/id6784858281';
+      // Lunara is not in the App Store, so iPhones open it in the browser.
+      var WEB = 'https://lunarazodiac.web.app/v/share';
       var PLAY_STORE = 'https://play.google.com/store/apps/details?id=com.getlunara.app';
       var ua = navigator.userAgent || '';
       // iPadOS 13 and later reports a Mac user agent by default; a Mac with a
@@ -18,7 +19,7 @@
       var isIOS = /iPhone|iPad|iPod/i.test(ua) ||
         (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
       var isAndroid = /Android/i.test(ua);
-      var target = isIOS ? APP_STORE : isAndroid ? PLAY_STORE : null;
+      var target = isIOS ? WEB : isAndroid ? PLAY_STORE : null;
       if (target) {
         document.documentElement.className = 'redirecting';
         window.location.replace(target);
@@ -111,15 +112,15 @@
   <main>
     <p class="eyebrow">Lunara</p>
     <h1>Get Lunara</h1>
-    <p class="opening">Opening your app store&hellip;</p>
+    <p class="opening">Opening Lunara&hellip;</p>
     <p class="lede">
-      A daily journal with a guide to the stars. Choose your store to download it.
+      Your birth chart, a daily reading, and tarot. Choose how to open it.
     </p>
 
     <div class="stores">
-      <a class="store" href="https://apps.apple.com/app/id6784858281">
-        <strong>App Store</strong>
-        <span>For iPhone</span>
+      <a class="store" href="https://lunarazodiac.web.app/v/share">
+        <strong>Open in your browser</strong>
+        <span>For iPhone and computer</span>
       </a>
       <a class="store" href="https://play.google.com/store/apps/details?id=com.getlunara.app">
         <strong>Google Play</strong>
