@@ -1,5 +1,5 @@
 Lunara Privacy Policy
-Last updated: December 29, 2026
+Last updated: December 30, 2026
 
 Lunara ("we", "us", "the app") is an astrology and tarot app for iPhone and Android. This policy explains what we collect, why, how it is stored, and who we share it with. We keep data collection to what the app needs to work.
 
@@ -24,6 +24,8 @@ Friends. If you use friends features, we store your friend code, the friend requ
 Subscription status. If you subscribe to Lunara Premium, Google Play or the App Store processes the payment, and our subscription provider RevenueCat tells us whether your subscription is active. If you subscribe in the browser version, Stripe sells the subscription and processes the payment through its Link service, and we send it your email address and account ID to start the checkout. We never receive or store your payment card details.
 
 The birth chart and couple reading on our website. What you type there is worked out in your browser and is not sent to us. If you open a reading in Lunara, your details, and the other person's if you added them, go along in a part of the link that is not sent to our servers. They stay in that browser tab. Yours are saved in your account when you finish setting it up, and the other person's are used as described above.
+
+Birth details before you have an account. You can see your first chart in Lunara without an account. The birth date, time, and city you type stay on your device until you make an account. They are then saved in your profile.
 
 Links you send. You can send someone a link to read your two charts together, from the website or the app. The link holds your birthday, your birth time and city if you gave them, and your name, and, if you made the reading first, the other person's too. They sit in the part of the link after the #, which our servers do not receive, but anyone who has the link can read them, and so can the chat app you send it with. We tell you this before you send it.
 
